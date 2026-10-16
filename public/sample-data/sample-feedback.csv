@@ -1,0 +1,13 @@
+feedback_id,date,account,arr,source,feedback
+FB-001,2026-09-14,Acme Property Group,48000,Support,"We manage over 200 properties and updating the management fee on each property individually takes forever."
+FB-002,2026-09-22,Northstar Living,72000,CSM,"Can I select multiple leases and edit them together? Doing these one by one is painful."
+FB-003,2026-09-28,Acme Property Group,48000,Survey,"We export everything to Excel when we need to make widespread changes."
+FB-004,2026-10-02,Urban Nest,36000,Support,"The portfolio dashboard takes nearly a minute to load at the start of every day."
+FB-005,2026-10-05,Keyline Partners,95000,CSM,"Our quarterly report needs custom columns, so the team rebuilds it manually in a spreadsheet."
+FB-006,2026-10-08,Northstar Living,72000,Support,"Bulk assigning owners would save our operations team hours every week."
+FB-007,2026-10-10,Harbor Homes,54000,Survey,"Reports are too rigid. I cannot answer basic questions without exporting raw data."
+FB-008,2026-10-12,Urban Nest,36000,Support,"Search times out when our full property list is loaded."
+FB-009,2026-08-18,Beacon Estates,61000,CSM,"It would be useful to compare regions on the dashboard without building a separate report."
+FB-010,2026-10-14,Acme Property Group,48000,Support,"Changing the status across a group of records should not require opening every item."
+FB-011,2026-10-15,Harbor Homes,54000,Survey,"The dashboard feels slow now that we added our second portfolio."
+FB-012,,Independent PM,,Email,"I wish onboarding made it clearer where to begin."
